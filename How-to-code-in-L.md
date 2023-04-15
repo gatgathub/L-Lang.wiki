@@ -14,3 +14,7 @@ To use a variable in a printf() statement, do:<br>
 `printf($var)`<br>
 Output:<br>
 `e`<br>
+### Ch. 3: Input
+To get input from the user, use:<br>
+`input("")`<br>
+Then, you can use `$\_input` to print it, or assign a variable to it
